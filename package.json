@@ -1,0 +1,14 @@
+{
+  "name": "seoul-soundline",
+  "version": "1.0.0",
+  "description": "Seoul Soundline — a Twilio Conversation Relay voice concierge for Seoul, powered by Google Gemini.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
