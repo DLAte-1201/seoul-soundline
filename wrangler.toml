@@ -1,0 +1,10 @@
+name = "seoul-soundline"
+main = "src/worker.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+# Non-secret configuration. Set GEMINI_API_KEY as an encrypted secret:
+#   npx wrangler secret put GEMINI_API_KEY
+# Optionally set PHONE_NUMBER_DISPLAY to the Twilio number judges can dial.
+[vars]
+GEMINI_MODEL = "gemini-2.5-flash"
