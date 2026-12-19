@@ -8,3 +8,6 @@ workers_dev = true
 # Optionally set PHONE_NUMBER_DISPLAY to the Twilio number judges can dial.
 [vars]
 GEMINI_MODEL = "gemini-4-hydrogen"
+
+[ai]
+binding = "AI"
